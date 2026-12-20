@@ -1,0 +1,9 @@
+{
+    "ai_enabled": true,
+    "api_key": "PASTE_YOUR_API_KEY_HERE",
+    "api_url": "https://api.openai.com/v1/chat/completions",
+    "model": "gpt-4o-mini",
+    "wake_word": "джарвис",
+    "vosk_model_path": "model",
+    "sample_rate": 16000
+}
